@@ -1,0 +1,9 @@
+openai
+spacy
+benepar
+pandas
+numpy
+scikit-learn
+tqdm
+matplotlib
+python-dotenv

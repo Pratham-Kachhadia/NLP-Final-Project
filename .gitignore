@@ -1,0 +1,16 @@
+@"
+venv310/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+dist/
+build/
+.env
+.venv
+*.log
+.DS_Store
+"@ | Out-File -FilePath .gitignore -Encoding utf8
